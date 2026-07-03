@@ -1,0 +1,456 @@
+{
+  "pillcrowShelf": 1,
+  "name": "Standard Shelf",
+  "home": "standardebooks.org",
+  "about": "Carefully typeset editions of books whose copyrights have ended.",
+  "books": [
+    {
+      "id": "a-christmas-carol",
+      "title": "A Christmas Carol",
+      "author": "Charles Dickens",
+      "words": 28626,
+      "file": "https://standardebooks.org/ebooks/charles-dickens/a-christmas-carol/downloads/charles-dickens_a-christmas-carol.epub?source=download"
+    },
+    {
+      "id": "a-tale-of-two-cities",
+      "title": "A Tale of Two Cities",
+      "author": "Charles Dickens",
+      "words": 136359,
+      "file": "https://standardebooks.org/ebooks/charles-dickens/a-tale-of-two-cities/downloads/charles-dickens_a-tale-of-two-cities.epub?source=download"
+    },
+    {
+      "id": "agnes-grey",
+      "title": "Agnes Grey",
+      "author": "Anne Brontë",
+      "words": 68241,
+      "file": "https://standardebooks.org/ebooks/anne-bronte/agnes-grey/downloads/anne-bronte_agnes-grey.epub?source=download"
+    },
+    {
+      "id": "alices-adventures-in-wonderland",
+      "title": "Alice’s Adventures in Wonderland",
+      "author": "Lewis Carroll. Illustrated by John Tenniel",
+      "words": 26738,
+      "file": "https://standardebooks.org/ebooks/lewis-carroll/alices-adventures-in-wonderland/john-tenniel/downloads/lewis-carroll_alices-adventures-in-wonderland_john-tenniel.epub?source=download"
+    },
+    {
+      "id": "anna-karenina",
+      "title": "Anna Karenina",
+      "author": "Leo Tolstoy. Translated by Constance Garnett",
+      "words": 350301,
+      "file": "https://standardebooks.org/ebooks/leo-tolstoy/anna-karenina/constance-garnett/downloads/leo-tolstoy_anna-karenina_constance-garnett.epub?source=download"
+    },
+    {
+      "id": "anne-of-green-gables",
+      "title": "Anne of Green Gables",
+      "author": "L. M. Montgomery",
+      "words": 102897,
+      "file": "https://standardebooks.org/ebooks/l-m-montgomery/anne-of-green-gables/downloads/l-m-montgomery_anne-of-green-gables.epub?source=download"
+    },
+    {
+      "id": "bleak-house",
+      "title": "Bleak House",
+      "author": "Charles Dickens",
+      "words": 354994,
+      "file": "https://standardebooks.org/ebooks/charles-dickens/bleak-house/downloads/charles-dickens_bleak-house.epub?source=download"
+    },
+    {
+      "id": "crime-and-punishment",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky. Translated by Constance Garnett",
+      "words": 204007,
+      "file": "https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment/constance-garnett/downloads/fyodor-dostoevsky_crime-and-punishment_constance-garnett.epub?source=download"
+    },
+    {
+      "id": "david-copperfield",
+      "title": "David Copperfield",
+      "author": "Charles Dickens",
+      "words": 356699,
+      "file": "https://standardebooks.org/ebooks/charles-dickens/david-copperfield/downloads/charles-dickens_david-copperfield.epub?source=download"
+    },
+    {
+      "id": "dracula",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "words": 161105,
+      "file": "https://standardebooks.org/ebooks/bram-stoker/dracula/downloads/bram-stoker_dracula.epub?source=download"
+    },
+    {
+      "id": "dubliners",
+      "title": "Dubliners",
+      "author": "James Joyce",
+      "words": 67582,
+      "file": "https://standardebooks.org/ebooks/james-joyce/dubliners/downloads/james-joyce_dubliners.epub?source=download"
+    },
+    {
+      "id": "emma",
+      "title": "Emma",
+      "author": "Jane Austen",
+      "words": 159862,
+      "file": "https://standardebooks.org/ebooks/jane-austen/emma/downloads/jane-austen_emma.epub?source=download"
+    },
+    {
+      "id": "ethan-frome",
+      "title": "Ethan Frome",
+      "author": "Edith Wharton",
+      "words": 35813,
+      "file": "https://standardebooks.org/ebooks/edith-wharton/ethan-frome/downloads/edith-wharton_ethan-frome.epub?source=download"
+    },
+    {
+      "id": "far-from-the-madding-crowd",
+      "title": "Far from the Madding Crowd",
+      "author": "Thomas Hardy",
+      "words": 137908,
+      "file": "https://standardebooks.org/ebooks/thomas-hardy/far-from-the-madding-crowd/downloads/thomas-hardy_far-from-the-madding-crowd.epub?source=download"
+    },
+    {
+      "id": "frankenstein",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "words": 77898,
+      "file": "https://standardebooks.org/ebooks/mary-shelley/frankenstein/downloads/mary-shelley_frankenstein.epub?source=download"
+    },
+    {
+      "id": "great-expectations",
+      "title": "Great Expectations",
+      "author": "Charles Dickens",
+      "words": 185414,
+      "file": "https://standardebooks.org/ebooks/charles-dickens/great-expectations/downloads/charles-dickens_great-expectations.epub?source=download"
+    },
+    {
+      "id": "gullivers-travels",
+      "title": "Gulliver’s Travels",
+      "author": "Jonathan Swift",
+      "words": 104057,
+      "file": "https://standardebooks.org/ebooks/jonathan-swift/gullivers-travels/downloads/jonathan-swift_gullivers-travels.epub?source=download"
+    },
+    {
+      "id": "hard-times",
+      "title": "Hard Times",
+      "author": "Charles Dickens",
+      "words": 103360,
+      "file": "https://standardebooks.org/ebooks/charles-dickens/hard-times/downloads/charles-dickens_hard-times.epub?source=download"
+    },
+    {
+      "id": "heart-of-darkness",
+      "title": "Heart of Darkness",
+      "author": "Joseph Conrad",
+      "words": 38496,
+      "file": "https://standardebooks.org/ebooks/joseph-conrad/heart-of-darkness/downloads/joseph-conrad_heart-of-darkness.epub?source=download"
+    },
+    {
+      "id": "jane-eyre",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "words": 186958,
+      "file": "https://standardebooks.org/ebooks/charlotte-bronte/jane-eyre/downloads/charlotte-bronte_jane-eyre.epub?source=download"
+    },
+    {
+      "id": "kidnapped",
+      "title": "Kidnapped",
+      "author": "Robert Louis Stevenson",
+      "words": 80628,
+      "file": "https://standardebooks.org/ebooks/robert-louis-stevenson/kidnapped/downloads/robert-louis-stevenson_kidnapped.epub?source=download"
+    },
+    {
+      "id": "little-women",
+      "title": "Little Women",
+      "author": "Louisa May Alcott",
+      "words": 186407,
+      "file": "https://standardebooks.org/ebooks/louisa-may-alcott/little-women/downloads/louisa-may-alcott_little-women.epub?source=download"
+    },
+    {
+      "id": "madame-bovary",
+      "title": "Madame Bovary",
+      "author": "Gustave Flaubert. Translated by Eleanor Marx-Aveling",
+      "words": 115725,
+      "file": "https://standardebooks.org/ebooks/gustave-flaubert/madame-bovary/eleanor-marx-aveling/downloads/gustave-flaubert_madame-bovary_eleanor-marx-aveling.epub?source=download"
+    },
+    {
+      "id": "mansfield-park",
+      "title": "Mansfield Park",
+      "author": "Jane Austen",
+      "words": 159785,
+      "file": "https://standardebooks.org/ebooks/jane-austen/mansfield-park/downloads/jane-austen_mansfield-park.epub?source=download"
+    },
+    {
+      "id": "meditations",
+      "title": "Meditations",
+      "author": "Marcus Aurelius. Translated by George Long",
+      "words": 45608,
+      "file": "https://standardebooks.org/ebooks/marcus-aurelius/meditations/george-long/downloads/marcus-aurelius_meditations_george-long.epub?source=download"
+    },
+    {
+      "id": "middlemarch",
+      "title": "Middlemarch",
+      "author": "George Eliot",
+      "words": 318045,
+      "file": "https://standardebooks.org/ebooks/george-eliot/middlemarch/downloads/george-eliot_middlemarch.epub?source=download"
+    },
+    {
+      "id": "moby-dick",
+      "title": "Moby Dick",
+      "author": "Herman Melville",
+      "words": 211202,
+      "file": "https://standardebooks.org/ebooks/herman-melville/moby-dick/downloads/herman-melville_moby-dick.epub?source=download"
+    },
+    {
+      "id": "my-antonia",
+      "title": "My Ántonia",
+      "author": "Willa Cather",
+      "words": 81493,
+      "file": "https://standardebooks.org/ebooks/willa-cather/my-antonia/downloads/willa-cather_my-antonia.epub?source=download"
+    },
+    {
+      "id": "north-and-south",
+      "title": "North and South",
+      "author": "Elizabeth Gaskell",
+      "words": 182124,
+      "file": "https://standardebooks.org/ebooks/elizabeth-gaskell/north-and-south/downloads/elizabeth-gaskell_north-and-south.epub?source=download"
+    },
+    {
+      "id": "northanger-abbey",
+      "title": "Northanger Abbey",
+      "author": "Jane Austen",
+      "words": 77464,
+      "file": "https://standardebooks.org/ebooks/jane-austen/northanger-abbey/downloads/jane-austen_northanger-abbey.epub?source=download"
+    },
+    {
+      "id": "oliver-twist",
+      "title": "Oliver Twist",
+      "author": "Charles Dickens",
+      "words": 157785,
+      "file": "https://standardebooks.org/ebooks/charles-dickens/oliver-twist/downloads/charles-dickens_oliver-twist.epub?source=download"
+    },
+    {
+      "id": "persuasion",
+      "title": "Persuasion",
+      "author": "Jane Austen",
+      "words": 83304,
+      "file": "https://standardebooks.org/ebooks/jane-austen/persuasion/downloads/jane-austen_persuasion.epub?source=download"
+    },
+    {
+      "id": "pride-and-prejudice",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "words": 121970,
+      "file": "https://standardebooks.org/ebooks/jane-austen/pride-and-prejudice/downloads/jane-austen_pride-and-prejudice.epub?source=download"
+    },
+    {
+      "id": "sense-and-sensibility",
+      "title": "Sense and Sensibility",
+      "author": "Jane Austen",
+      "words": 119255,
+      "file": "https://standardebooks.org/ebooks/jane-austen/sense-and-sensibility/downloads/jane-austen_sense-and-sensibility.epub?source=download"
+    },
+    {
+      "id": "silas-marner",
+      "title": "Silas Marner",
+      "author": "George Eliot",
+      "words": 71422,
+      "file": "https://standardebooks.org/ebooks/george-eliot/silas-marner/downloads/george-eliot_silas-marner.epub?source=download"
+    },
+    {
+      "id": "tess-of-the-durbervilles",
+      "title": "Tess of the d’Urbervilles",
+      "author": "Thomas Hardy",
+      "words": 149816,
+      "file": "https://standardebooks.org/ebooks/thomas-hardy/tess-of-the-durbervilles/downloads/thomas-hardy_tess-of-the-durbervilles.epub?source=download"
+    },
+    {
+      "id": "the-adventures-of-huckleberry-finn",
+      "title": "The Adventures of Huckleberry Finn",
+      "author": "Mark Twain",
+      "words": 111082,
+      "file": "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-huckleberry-finn/downloads/mark-twain_the-adventures-of-huckleberry-finn.epub?source=download"
+    },
+    {
+      "id": "the-adventures-of-sherlock-holmes",
+      "title": "The Adventures of Sherlock Holmes",
+      "author": "Arthur Conan Doyle",
+      "words": 104582,
+      "file": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-adventures-of-sherlock-holmes/downloads/arthur-conan-doyle_the-adventures-of-sherlock-holmes.epub?source=download"
+    },
+    {
+      "id": "the-adventures-of-tom-sawyer",
+      "title": "The Adventures of Tom Sawyer",
+      "author": "Mark Twain",
+      "words": 70812,
+      "file": "https://standardebooks.org/ebooks/mark-twain/the-adventures-of-tom-sawyer/downloads/mark-twain_the-adventures-of-tom-sawyer.epub?source=download"
+    },
+    {
+      "id": "the-age-of-innocence",
+      "title": "The Age of Innocence",
+      "author": "Edith Wharton",
+      "words": 101823,
+      "file": "https://standardebooks.org/ebooks/edith-wharton/the-age-of-innocence/downloads/edith-wharton_the-age-of-innocence.epub?source=download"
+    },
+    {
+      "id": "the-art-of-war",
+      "title": "The Art of War",
+      "author": "Sun Tzu. Translated by Lionel Giles",
+      "words": 24005,
+      "file": "https://standardebooks.org/ebooks/sun-tzu/the-art-of-war/lionel-giles/downloads/sun-tzu_the-art-of-war_lionel-giles.epub?source=download"
+    },
+    {
+      "id": "the-awakening",
+      "title": "The Awakening",
+      "author": "Kate Chopin",
+      "words": 49860,
+      "file": "https://standardebooks.org/ebooks/kate-chopin/the-awakening/downloads/kate-chopin_the-awakening.epub?source=download"
+    },
+    {
+      "id": "the-call-of-the-wild",
+      "title": "The Call of the Wild",
+      "author": "Jack London",
+      "words": 31792,
+      "file": "https://standardebooks.org/ebooks/jack-london/the-call-of-the-wild/downloads/jack-london_the-call-of-the-wild.epub?source=download"
+    },
+    {
+      "id": "the-hound-of-the-baskervilles",
+      "title": "The Hound of the Baskervilles",
+      "author": "Arthur Conan Doyle",
+      "words": 59283,
+      "file": "https://standardebooks.org/ebooks/arthur-conan-doyle/the-hound-of-the-baskervilles/downloads/arthur-conan-doyle_the-hound-of-the-baskervilles.epub?source=download"
+    },
+    {
+      "id": "the-invisible-man",
+      "title": "The Invisible Man",
+      "author": "H. G. Wells",
+      "words": 48767,
+      "file": "https://standardebooks.org/ebooks/h-g-wells/the-invisible-man/downloads/h-g-wells_the-invisible-man.epub?source=download"
+    },
+    {
+      "id": "the-jungle-book",
+      "title": "The Jungle Book",
+      "author": "Rudyard Kipling",
+      "words": 50969,
+      "file": "https://standardebooks.org/ebooks/rudyard-kipling/the-jungle-book/downloads/rudyard-kipling_the-jungle-book.epub?source=download"
+    },
+    {
+      "id": "the-mayor-of-casterbridge",
+      "title": "The Mayor of Casterbridge",
+      "author": "Thomas Hardy",
+      "words": 116305,
+      "file": "https://standardebooks.org/ebooks/thomas-hardy/the-mayor-of-casterbridge/downloads/thomas-hardy_the-mayor-of-casterbridge.epub?source=download"
+    },
+    {
+      "id": "the-mill-on-the-floss",
+      "title": "The Mill on the Floss",
+      "author": "George Eliot",
+      "words": 207310,
+      "file": "https://standardebooks.org/ebooks/george-eliot/the-mill-on-the-floss/downloads/george-eliot_the-mill-on-the-floss.epub?source=download"
+    },
+    {
+      "id": "the-moonstone",
+      "title": "The Moonstone",
+      "author": "Wilkie Collins",
+      "words": 196206,
+      "file": "https://standardebooks.org/ebooks/wilkie-collins/the-moonstone/downloads/wilkie-collins_the-moonstone.epub?source=download"
+    },
+    {
+      "id": "the-picture-of-dorian-gray",
+      "title": "The Picture of Dorian Gray",
+      "author": "Oscar Wilde",
+      "words": 79057,
+      "file": "https://standardebooks.org/ebooks/oscar-wilde/the-picture-of-dorian-gray/downloads/oscar-wilde_the-picture-of-dorian-gray.epub?source=download"
+    },
+    {
+      "id": "the-prince",
+      "title": "The Prince",
+      "author": "Niccolò Machiavelli. Translated by W. K. Marriott",
+      "words": 34990,
+      "file": "https://standardebooks.org/ebooks/niccolo-machiavelli/the-prince/w-k-marriott/downloads/niccolo-machiavelli_the-prince_w-k-marriott.epub?source=download"
+    },
+    {
+      "id": "the-scarlet-letter",
+      "title": "The Scarlet Letter",
+      "author": "Nathaniel Hawthorne",
+      "words": 83919,
+      "file": "https://standardebooks.org/ebooks/nathaniel-hawthorne/the-scarlet-letter/downloads/nathaniel-hawthorne_the-scarlet-letter.epub?source=download"
+    },
+    {
+      "id": "the-secret-garden",
+      "title": "The Secret Garden",
+      "author": "Frances Hodgson Burnett",
+      "words": 80949,
+      "file": "https://standardebooks.org/ebooks/frances-hodgson-burnett/the-secret-garden/downloads/frances-hodgson-burnett_the-secret-garden.epub?source=download"
+    },
+    {
+      "id": "the-strange-case-of-dr-jekyll-and-mr-hyde",
+      "title": "The Strange Case of Dr. Jekyll and Mr. Hyde",
+      "author": "Robert Louis Stevenson",
+      "words": 25664,
+      "file": "https://standardebooks.org/ebooks/robert-louis-stevenson/the-strange-case-of-dr-jekyll-and-mr-hyde/downloads/robert-louis-stevenson_the-strange-case-of-dr-jekyll-and-mr-hyde.epub?source=download"
+    },
+    {
+      "id": "the-time-machine",
+      "title": "The Time Machine",
+      "author": "H. G. Wells",
+      "words": 32429,
+      "file": "https://standardebooks.org/ebooks/h-g-wells/the-time-machine/downloads/h-g-wells_the-time-machine.epub?source=download"
+    },
+    {
+      "id": "the-turn-of-the-screw",
+      "title": "The Turn of the Screw",
+      "author": "Henry James",
+      "words": 42795,
+      "file": "https://standardebooks.org/ebooks/henry-james/the-turn-of-the-screw/downloads/henry-james_the-turn-of-the-screw.epub?source=download"
+    },
+    {
+      "id": "the-war-of-the-worlds",
+      "title": "The War of the Worlds",
+      "author": "H. G. Wells",
+      "words": 60181,
+      "file": "https://standardebooks.org/ebooks/h-g-wells/the-war-of-the-worlds/downloads/h-g-wells_the-war-of-the-worlds.epub?source=download"
+    },
+    {
+      "id": "the-woman-in-white",
+      "title": "The Woman in White",
+      "author": "Wilkie Collins",
+      "words": 247378,
+      "file": "https://standardebooks.org/ebooks/wilkie-collins/the-woman-in-white/downloads/wilkie-collins_the-woman-in-white.epub?source=download"
+    },
+    {
+      "id": "the-wonderful-wizard-of-oz",
+      "title": "The Wonderful Wizard of Oz",
+      "author": "L. Frank Baum",
+      "words": 39461,
+      "file": "https://standardebooks.org/ebooks/l-frank-baum/the-wonderful-wizard-of-oz/downloads/l-frank-baum_the-wonderful-wizard-of-oz.epub?source=download"
+    },
+    {
+      "id": "treasure-island",
+      "title": "Treasure Island",
+      "author": "Robert Louis Stevenson",
+      "words": 68365,
+      "file": "https://standardebooks.org/ebooks/robert-louis-stevenson/treasure-island/downloads/robert-louis-stevenson_treasure-island.epub?source=download"
+    },
+    {
+      "id": "vanity-fair",
+      "title": "Vanity Fair",
+      "author": "William Makepeace Thackeray",
+      "words": 303896,
+      "file": "https://standardebooks.org/ebooks/william-makepeace-thackeray/vanity-fair/downloads/william-makepeace-thackeray_vanity-fair.epub?source=download"
+    },
+    {
+      "id": "walden",
+      "title": "Walden",
+      "author": "Henry David Thoreau",
+      "words": 106677,
+      "file": "https://standardebooks.org/ebooks/henry-david-thoreau/walden/downloads/henry-david-thoreau_walden.epub?source=download"
+    },
+    {
+      "id": "white-fang",
+      "title": "White Fang",
+      "author": "Jack London",
+      "words": 72082,
+      "file": "https://standardebooks.org/ebooks/jack-london/white-fang/downloads/jack-london_white-fang.epub?source=download"
+    },
+    {
+      "id": "wuthering-heights",
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë",
+      "words": 116440,
+      "file": "https://standardebooks.org/ebooks/emily-bronte/wuthering-heights/downloads/emily-bronte_wuthering-heights.epub?source=download"
+    }
+  ]
+}
